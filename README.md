@@ -58,7 +58,7 @@ Privacy & Security and click **Open Anyway**.
 
 ## Price
 
-Free for 14 days, then £3.99 once (UK VAT included). No subscription, free 1.x updates, up to 3 Macs.
+Free for 14 days, then £3.99 once (UK VAT included). No subscription, free 1.x updates. One licence covers one computer and one phone.
 
 ## Help
 
