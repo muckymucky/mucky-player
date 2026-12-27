@@ -53,8 +53,7 @@ There are no dates yet. To hear when they're out, click **Watch → Custom → R
 - A Mac with Apple Silicon, on macOS 12 Monterey or later
 - A Navidrome server
 
-mucky isn't notarised by Apple yet. The first time you open it, and after an update, go to System Settings →
-Privacy & Security and click **Open Anyway**.
+mucky is notarised by Apple. The first time you open it, macOS asks you to confirm: click **Open**.
 
 ## Price
 
